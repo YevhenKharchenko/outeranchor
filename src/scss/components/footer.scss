@@ -1,54 +1,22 @@
 .footer {
+  background: rgba(15, 23, 32, 0.8);
+
   @include media(desktop) {
   }
 }
 
 .footer-bg-wrapper {
-  padding-top: 10px;
-  padding-bottom: 10px;
+  padding-top: 25px;
+  padding-bottom: 20px;
 
   @include media(desktop) {
-    padding-top: 35px;
-    padding-bottom: 35px;
+    padding-top: 25px;
+    padding-bottom: 25px;
   }
 }
 
 .footer-container {
   @include media(desktop) {
-  }
-}
-
-.footer-nav-list {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 20px;
-  margin-bottom: 30px;
-
-  @include media(desktop) {
-    gap: 70px;
-    margin-bottom: 42px;
-  }
-}
-
-.footer-nav-list-item {
-  @include media(desktop) {
-  }
-}
-
-.footer-nav-list-link {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  font-family: 'Inter', sans-serif;
-  font-weight: 500;
-  font-size: 14px;
-  text-align: center;
-  color: rgba(255, 255, 255, 0.51);
-
-  @include media(desktop) {
-    font-size: 18px;
-    line-height: 1.11111;
   }
 }
 
@@ -65,7 +33,6 @@
   margin-bottom: 30px;
 
   @include media(desktop) {
-    margin-bottom: 67px;
   }
 }
 
@@ -73,32 +40,14 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 20px;
+  gap: 50px;
 
   @include media(desktop) {
   }
 }
 
 .footer-list-item {
-  &:first-child {
-    position: relative;
-
-    &::after {
-      content: '|';
-      font-size: 14px;
-      color: rgba(255, 255, 255, 0.4);
-      position: absolute;
-      right: -10px;
-      bottom: 0;
-    }
-  }
-
   @include media(desktop) {
-    &:first-child {
-      &::after {
-        font-size: 18px;
-      }
-    }
   }
 }
 
@@ -108,23 +57,46 @@
   align-items: center;
   font-family: 'Inter', sans-serif;
   font-weight: 400;
-  font-size: 14px;
+  font-size: 12px;
+  line-height: 2.4375;
   text-align: center;
-  color: rgba(255, 255, 255, 0.4);
+  color: #cbd5e1;
 
   @include media(desktop) {
     font-size: 18px;
+    line-height: 1.625;
   }
 }
 
 .footer-text {
   font-family: 'Inter', sans-serif;
   font-weight: 400;
-  font-size: 14px;
+  font-size: 12px;
+  line-height: 2.4375;
   text-align: center;
-  color: rgba(255, 255, 255, 0.4);
+  color: #cbd5e1;
+  margin-bottom: 50px;
 
   @include media(desktop) {
     font-size: 18px;
+    line-height: 1.625;
+  }
+}
+
+.footer-bottom-text {
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  text-transform: uppercase;
+  text-align: center;
+  color: #cbd5e1;
+  max-width: 330px;
+  margin-left: auto;
+  margin-right: auto;
+
+  @include media(desktop) {
+    font-size: 18px;
+    line-height: 1.625;
+    max-width: max-content;
   }
 }
