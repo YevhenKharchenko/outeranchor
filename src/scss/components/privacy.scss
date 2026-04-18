@@ -74,6 +74,7 @@
 .policy-section a {
   text-decoration: underline;
   text-decoration-skip-ink: none;
+  word-break: break-all;
 
   @include media(desktop) {
   }
