@@ -8,11 +8,16 @@
   padding-bottom: 10px;
   max-width: 375px;
   margin: 0 auto;
+  background-image: url(../img/hero/hero-bg-mob.png);
+  background-repeat: no-repeat;
+  background-position: bottom left;
+  background-size: auto;
 
   @include media(desktop) {
     padding-top: 165px;
     padding-bottom: 108px;
     max-width: 1440px;
+    background-image: url(../img/hero/hero-bg-desk.png);
   }
 }
 
